@@ -21,6 +21,7 @@ upstream, not misconfigured locally.
   (e.g. `2018 indian chief classic`). 2018 yields 560 classes.
 - `images` uses DuckDuckGo via the `ddgs` package (no key) → `data/motorcycle_data/<class>/`.
 - Resumable — skips folders that are already full.
+- Gotcha: a totalmotorcycle.com seed is sports-bike-only. Logan rejected and deleted that data 3 times (no sport bikes wanted); the Vietnam class list comes from the Chotot API. Past findings: `docs/agent-notes.md`.
 
 ```bash
 uv run --with requests --with beautifulsoup4 --with ddgs code/scrape_motorcycles.py
